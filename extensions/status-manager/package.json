@@ -1,0 +1,33 @@
+{
+  "name": "status-manager",
+  "displayName": "Status Manager",
+  "description": "Manages status bar and system status",
+  "version": "1.0.0",
+  "publisher": "void-editor",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/browser/statusManagerBrowserMain",
+  "browser": "./dist/browser/statusManagerBrowserMain",
+  "contributes": {
+    "commands": [
+      {
+        "command": "status-manager.clearStatus",
+        "title": "Clear Status",
+        "category": "Status"
+      },
+      {
+        "command": "status-manager.showExtensions",
+        "title": "Show Extensions Status",
+        "category": "Status"
+      }
+    ]
+  }
+}

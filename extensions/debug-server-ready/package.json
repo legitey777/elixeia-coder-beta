@@ -1,0 +1,27 @@
+{
+  "name": "debug-server-ready",
+  "displayName": "Debug Server Ready",
+  "description": "Debug server ready notifications",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Debuggers"
+  ],
+  "activationEvents": [
+    "onCommand:extension.node-debug.startSession"
+  ],
+  "main": "./dist/browser/debugServerReadyBrowserMain",
+  "browser": "./dist/browser/debugServerReadyBrowserMain",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.node-debug.startSession",
+        "title": "Start Debug Session"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "clojure",
+  "displayName": "Clojure",
+  "description": "Clojure language support",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:clojure"
+  ],
+  "main": "./dist/browser/clojureBrowserMain",
+  "browser": "./dist/browser/clojureBrowserMain",
+  "contributes": {
+    "languages": [
+      {
+        "id": "clojure",
+        "aliases": ["Clojure", "clojure"],
+        "extensions": [".clj", ".cljs", ".cljc", ".edn"],
+        "configuration": "./language-configuration.json"
+      }
+    ]
+  }
+}

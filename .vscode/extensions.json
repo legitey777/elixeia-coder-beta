@@ -1,0 +1,14 @@
+{
+    "recommendations": [
+        "void-editor.void-editor-main",
+        "void-editor.chat",
+        "vscode.git",
+        "vscode.emmet",
+        "vscode.debug-auto-launch",
+        "vscode.debug-server-ready",
+        "vscode.bat",
+        "vscode.clojure",
+        "vscode.coffeescript",
+        "vscode.cpp"
+    ]
+}

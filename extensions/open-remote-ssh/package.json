@@ -1,0 +1,61 @@
+{
+  "name": "open-remote-ssh",
+  "displayName": "Remote - SSH",
+  "description": "Open any folder or workspace on a remote machine using SSH",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Other",
+    "Remote Development"
+  ],
+  "activationEvents": [
+    "onCommand:ssh.connect",
+    "onCommand:ssh.disconnect"
+  ],
+  "main": "./dist/browser/sshBrowserMain.js",
+  "browser": "./dist/browser/sshBrowserMain.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ssh.connect",
+        "title": "Connect to Host",
+        "category": "SSH"
+      },
+      {
+        "command": "ssh.disconnect",
+        "title": "Disconnect from Host",
+        "category": "SSH"
+      },
+      {
+        "command": "ssh.newWindow",
+        "title": "New Window",
+        "category": "SSH"
+      },
+      {
+        "command": "ssh.openConfig",
+        "title": "Open SSH Configuration File",
+        "category": "SSH"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "ssh.connect"
+        },
+        {
+          "command": "ssh.disconnect"
+        },
+        {
+          "command": "ssh.newWindow"
+        },
+        {
+          "command": "ssh.openConfig"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "coffeescript",
+  "displayName": "CoffeeScript",
+  "description": "CoffeeScript language support",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:coffeescript"
+  ],
+  "main": "./dist/browser/coffeescriptBrowserMain",
+  "browser": "./dist/browser/coffeescriptBrowserMain",
+  "contributes": {
+    "languages": [
+      {
+        "id": "coffeescript",
+        "aliases": ["CoffeeScript", "coffeescript", "coffee"],
+        "extensions": [".coffee"],
+        "configuration": "./language-configuration.json"
+      }
+    ]
+  }
+}

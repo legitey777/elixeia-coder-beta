@@ -1,0 +1,36 @@
+{
+  "name": "bat",
+  "displayName": "Batch",
+  "description": "Batch file language support",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:bat"
+  ],
+  "main": "./dist/browser/batBrowserMain",
+  "browser": "./dist/browser/batBrowserMain",
+  "contributes": {
+    "languages": [
+      {
+        "id": "bat",
+        "aliases": ["Batch", "batch"],
+        "extensions": [".bat", ".cmd"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "bat",
+        "scopeName": "source.batchfile",
+        "path": "./syntaxes/batchfile.tmLanguage.json"
+      }
+    ]
+  }
+}

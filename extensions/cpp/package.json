@@ -1,0 +1,29 @@
+{
+  "name": "cpp",
+  "displayName": "C++",
+  "description": "C++ language support",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:cpp"
+  ],
+  "main": "./dist/browser/cppBrowserMain",
+  "browser": "./dist/browser/cppBrowserMain",
+  "contributes": {
+    "languages": [
+      {
+        "id": "cpp",
+        "aliases": ["C++", "cpp", "cplusplus"],
+        "extensions": [".cpp", ".cc", ".cxx", ".c++", ".hpp", ".hh", ".hxx", ".h++"],
+        "configuration": "./language-configuration.json"
+      }
+    ]
+  }
+}

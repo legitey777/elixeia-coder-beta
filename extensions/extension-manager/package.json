@@ -1,0 +1,51 @@
+{
+  "name": "extension-manager",
+  "displayName": "Extension Manager",
+  "description": "Manages extension badges and notifications",
+  "version": "1.0.0",
+  "publisher": "void-editor",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/browser/extensionManagerBrowserMain",
+  "browser": "./dist/browser/extensionManagerBrowserMain",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension-manager.clearBadges",
+        "title": "Clear Extension Badges",
+        "category": "Extensions"
+      },
+      {
+        "command": "extension-manager.refresh",
+        "title": "Refresh Extensions",
+        "category": "Extensions"
+      },
+      {
+        "command": "extension-manager.showInstalled",
+        "title": "Show Installed Extensions",
+        "category": "Extensions"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "extension-manager.clearBadges"
+        },
+        {
+          "command": "extension-manager.refresh"
+        },
+        {
+          "command": "extension-manager.showInstalled"
+        }
+      ]
+    }
+  }
+}

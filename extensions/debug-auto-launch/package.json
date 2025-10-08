@@ -1,0 +1,27 @@
+{
+  "name": "debug-auto-launch",
+  "displayName": "Debug Auto Launch",
+  "description": "Automatically launch debug configurations",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Debuggers"
+  ],
+  "activationEvents": [
+    "onDebug"
+  ],
+  "main": "./dist/browser/debugAutoLaunchBrowserMain",
+  "browser": "./dist/browser/debugAutoLaunchBrowserMain",
+  "contributes": {
+    "debuggers": [
+      {
+        "type": "node",
+        "label": "Node.js"
+      }
+    ]
+  }
+}

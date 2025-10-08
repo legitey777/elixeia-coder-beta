@@ -1,0 +1,43 @@
+{
+  "name": "extensions-list",
+  "displayName": "Extensions List",
+  "description": "Lists all installed extensions",
+  "version": "1.0.0",
+  "publisher": "void-editor",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/browser/extensionsListBrowserMain",
+  "browser": "./dist/browser/extensionsListBrowserMain",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extensions-list.show",
+        "title": "Show Extensions List",
+        "category": "Extensions"
+      },
+      {
+        "command": "extensions-list.count",
+        "title": "Show Extensions Count",
+        "category": "Extensions"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "extensions-list.show"
+        },
+        {
+          "command": "extensions-list.count"
+        }
+      ]
+    }
+  }
+}

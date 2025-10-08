@@ -1,0 +1,23 @@
+{
+    "folders": [
+        {
+            "name": "Void Editor",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "workbench.startupEditor": "welcomePage",
+        "workbench.colorTheme": "Default Dark+",
+        "editor.fontSize": 14,
+        "files.autoSave": "afterDelay",
+        "git.enabled": true,
+        "extensions.autoUpdate": false
+    },
+    "extensions": {
+        "recommendations": [
+            "void-editor.chat",
+            "vscode.git",
+            "vscode.debug-auto-launch"
+        ]
+    }
+}

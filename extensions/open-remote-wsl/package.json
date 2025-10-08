@@ -1,0 +1,61 @@
+{
+  "name": "open-remote-wsl",
+  "displayName": "Remote - WSL",
+  "description": "Open any folder or workspace on a remote machine using WSL",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Other",
+    "Remote Development"
+  ],
+  "activationEvents": [
+    "onCommand:wsl.connect",
+    "onCommand:wsl.disconnect"
+  ],
+  "main": "./dist/browser/wslBrowserMain.js",
+  "browser": "./dist/browser/wslBrowserMain.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "wsl.connect",
+        "title": "Connect to WSL",
+        "category": "WSL"
+      },
+      {
+        "command": "wsl.disconnect",
+        "title": "Disconnect from WSL",
+        "category": "WSL"
+      },
+      {
+        "command": "wsl.newWindow",
+        "title": "New Window",
+        "category": "WSL"
+      },
+      {
+        "command": "wsl.openFolder",
+        "title": "Open Folder in WSL",
+        "category": "WSL"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "wsl.connect"
+        },
+        {
+          "command": "wsl.disconnect"
+        },
+        {
+          "command": "wsl.newWindow"
+        },
+        {
+          "command": "wsl.openFolder"
+        }
+      ]
+    }
+  }
+}

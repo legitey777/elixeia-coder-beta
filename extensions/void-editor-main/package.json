@@ -1,0 +1,44 @@
+{
+  "name": "void-editor-main",
+  "displayName": "Void Editor Main",
+  "description": "Main extension that loads all Void Editor functionality",
+  "version": "1.0.0",
+  "publisher": "void-editor",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/browser/voidEditorMainBrowserMain",
+  "browser": "./dist/browser/voidEditorMainBrowserMain",
+  "contributes": {
+    "views": {
+      "chat": [
+        {
+          "id": "void-editor-chat",
+          "name": "Void Editor AI",
+          "when": "true"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "void-editor.showStatus",
+        "title": "Show Status",
+        "category": "Void Editor"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "void-editor.showStatus"
+        }
+      ]
+    }
+  }
+}

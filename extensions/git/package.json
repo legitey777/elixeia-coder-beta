@@ -1,0 +1,45 @@
+{
+  "name": "git",
+  "displayName": "Git",
+  "description": "Git source control integration",
+  "version": "1.0.0",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "SCM Providers"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/browser/gitBrowserMain",
+  "browser": "./dist/browser/gitBrowserMain",
+  "contributes": {
+    "scmProviders": [
+      {
+        "id": "git",
+        "label": "Git"
+      }
+    ],
+    "commands": [
+      {
+        "command": "git.openChange",
+        "title": "Open Change"
+      },
+      {
+        "command": "git.stage",
+        "title": "Stage"
+      },
+      {
+        "command": "git.unstage",
+        "title": "Unstage"
+      },
+      {
+        "command": "git.commit",
+        "title": "Commit"
+      }
+    ]
+  }
+}
